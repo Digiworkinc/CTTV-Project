@@ -1,0 +1,5 @@
+{
+  "name": "Yogyakarta CCTV Live",
+  "description": "An interface to aggregate and display accessible public CCTV feeds from various locations in Yogyakarta, providing a live look at the city's key areas.",
+  "requestFramePermissions": []
+}
